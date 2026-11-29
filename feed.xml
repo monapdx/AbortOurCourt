@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Abort the Supreme Court | Blog</title>
+    <link>https://abortsupremecourt.com/posts.html</link>
+    <description>New blog posts from Abort the Supreme Court.</description>
+    <atom:link href="https://raw.githubusercontent.com/monapdx/AbortOurCourt/main/feed.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
